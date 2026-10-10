@@ -1,0 +1,1 @@
+SELECT avg(p.service_amount) AS average_ticket FROM payments p JOIN appointments a ON a.appointment_id = p.appointment_id WHERE p.business_id = 42 AND p.refunded = 0 AND p.service_amount > 0 AND a.booked_by <> 'staff_test'

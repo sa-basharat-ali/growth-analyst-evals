@@ -1,0 +1,1 @@
+SELECT COUNT(*) AS new_clients FROM clients c WHERE c.business_id = 42 AND c.first_visit_at >= '2026-07-01' AND c.first_visit_at < '2026-10-01' AND EXISTS (SELECT 1 FROM appointments a WHERE a.client_id = c.client_id AND a.business_id = 42 AND a.status = 'completed' AND a.booked_by = 'client')

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Growth analyst evals</title>
+<meta name="description" content="A real AI growth analyst on a salon booking warehouse, scored under three versions of its context.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f3f1;--paper:#fffdfc;--ink:#1b1716;--mute:#6b6260;--line:#e2d9d5;--line2:#f0e9e6;--acc:#b2476b;--acc-soft:#f7e6ec;--green:#17784c;--green-soft:#e0f2e8;--red:#b9372b;--amber:#9a6200;--amber-soft:#fcefd6;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace;--sans:"Space Grotesk",system-ui,-apple-system,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121010;--paper:#1a1717;--ink:#efe9e7;--mute:#a69c99;--line:#332c2b;--line2:#241f1e;--acc:#f08bab;--acc-soft:#3a1f29;--green:#5fd398;--green-soft:#163325;--red:#ff8b7d;--amber:#f0b45a;--amber-soft:#36280f;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.6 var(--sans);padding:28px 16px 64px;font-variant-numeric:tabular-nums}
+.wrap{max-width:900px;margin:0 auto;display:grid;gap:18px}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);background:var(--paper);border:1px solid var(--line);border-radius:10px}.strip div{padding:9px 16px;border-right:1px solid var(--line)}.strip div:last-child{border-right:0}
+.lbl{font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}.val{font-weight:500;font-size:14px}
+h1{font:700 clamp(30px,5vw,46px)/1.05 var(--sans);letter-spacing:-.025em;margin:14px 0 12px;text-wrap:balance}.lede{color:var(--mute);max-width:66ch;margin:0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding:14px 18px;border-bottom:1px solid var(--line)}.head h2{font:600 19px/1.3 var(--sans);margin:0}.head .no{font:500 12px var(--mono);color:var(--mute)}
+.body{padding:16px 18px}p{margin:0 0 12px;max-width:68ch}.note{font-size:13.5px;color:var(--mute)}
+.steps{display:grid;gap:10px;padding:16px 18px}.step{display:grid;grid-template-columns:minmax(200px,320px) 1fr 70px;gap:12px;align-items:center;font-size:14px}
+.step .t{height:14px;background:var(--line2);border-radius:3px;overflow:hidden}.step .t i{display:block;height:100%;background:var(--acc)}.step .v{font:600 13px var(--mono);text-align:right}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px}th{font:500 11px var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--mute);text-align:left;padding:8px 14px;border-bottom:1px solid var(--line)}td{padding:10px 14px;border-bottom:1px solid var(--line2)}tr:last-child td{border-bottom:0}.n{text-align:right;font-family:var(--mono)}
+.r{color:var(--red)}.g{color:var(--green)}
+.got{border-color:var(--amber)}.got .head{background:var(--amber-soft)}.got .head h2{color:var(--amber)}
+code{font:13px var(--mono);background:var(--line2);padding:1px 5px;border-radius:4px}pre{font:12.5px/1.6 var(--mono);background:var(--line2);padding:12px 14px;border-radius:8px;overflow-x:auto;margin:0}
+footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mute)}a{color:var(--acc)}
+@media (max-width:620px){.strip{grid-template-columns:1fr}.strip div{border-right:0;border-bottom:1px solid var(--line)}.step{grid-template-columns:1fr 60px}.step .t{grid-column:1/-1;order:3}}
+</style></head><body><div class="wrap">
+<div class="strip"><div><div class="lbl">Role</div><div class="val">Senior Analytics Engineer</div></div><div><div class="lbl">Company</div><div class="val">Genius AI</div></div><div><div class="lbl">Candidate</div><div class="val">Syed Ahmed Basharat Ali</div></div></div>
+<header><h1>How much of an AI growth analyst's accuracy is the data team's work?</h1>
+<p class="lede">A real agent answers a salon owner's questions with SQL against a synthetic booking warehouse (300 businesses, 58,650 appointments, 50,381 payments), under three versions of its context. Each answer is scored on its filters and its number.</p></header>
+<section class="card"><div class="head"><h2>Right number, out of 16</h2><span class="no">8 questions x 2 samples</span></div>
+<div class="steps">
+<div class="step"><span>Schema only</span><span class="t"><i style="width:63%"></i></span><span class="v">10/16</span></div>
+<div class="step"><span>+ column docs</span><span class="t"><i style="width:81%"></i></span><span class="v">13/16</span></div>
+<div class="step"><span>+ metric definitions</span><span class="t"><i style="width:100%"></i></span><span class="v">16/16</span></div>
+</div><div class="body" style="padding-top:0"><p class="note" style="margin:0">Right filters (tips, refunds, test bookings, local time, peer set): 24/28 → 26/28 → 28/28. The agent got time zones and tips-out-of-revenue right from the schema alone. Every miss was a definition.</p></div></section>
+<section class="card"><div class="head"><h2>"What is my average ticket?"</h2><span class="no">true: $132.41</span></div>
+<div class="tw"><table><thead><tr><th>Context</th><th class="n">Answer</th><th>What went wrong</th></tr></thead><tbody>
+<tr><td>Schema only</td><td class="n r">$157</td><td>added tips to the ticket (19% high)</td></tr>
+<tr><td>+ column docs</td><td class="n r">$130</td><td>dropped tips, but averaged in rows that are only a no-show fee</td></tr>
+<tr><td>+ metric definitions</td><td class="n g">$132.41</td><td>right</td></tr>
+</tbody></table></div><div class="body"><p class="note" style="margin:0">Docs describe columns; the number needs a rule. The same pattern broke "similar businesses" (one answer benchmarked the salon against itself) and the no-show rate (early cancellations in the denominator).</p></div></section>
+<section class="card got"><div class="head"><h2>The part I got wrong</h2></div><div class="body"><p style="margin:0">My first scoring made better context look harmful: tips and Saturday counts fell from 2/2 to 0/2 once the agent read the docs. The agent was right. My scorer lowercased each query before running it, turning <code>strftime('%Y-%m')</code> into <code>'%y-%m'</code>, a two-digit year, so every query grouped by month returned nothing, and the context-aware queries were the ones using that pattern. It now runs exactly what the agent wrote.</p></div></section>
+<section class="card"><div class="head"><h2>Run it</h2><span class="no">stdlib only</span></div><div class="body"><pre>python3 agent_eval.py          # scores the 48 cached queries
+python3 agent_eval.py --ask    # asks the agent again</pre></div></section>
+<footer><span>Synthetic data, fixed seed. No real business, client or stylist.</span><span>Syed Ahmed Basharat Ali · sabasharat.ali@gmail.com · <a href="https://basharat.net">basharat.net</a> · <a href="https://github.com/sa-basharat-ali/growth-analyst-evals">source</a></span></footer>
+</div></body></html>

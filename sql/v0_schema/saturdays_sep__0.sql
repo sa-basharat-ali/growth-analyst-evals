@@ -1,0 +1,1 @@
+SELECT COUNT(*) AS completed_saturday_appointments FROM appointments a LEFT JOIN staff s ON s.staff_id = a.staff_id WHERE a.business_id = 42 AND a.status = 'completed' AND COALESCE(s.is_test, 0) = 0 AND strftime('%w', datetime(a.starts_at_utc, '-4 hours')) = '6' AND datetime(a.starts_at_utc, '-4 hours') >= '2026-09-01' AND datetime(a.starts_at_utc, '-4 hours') < '2026-10-01';

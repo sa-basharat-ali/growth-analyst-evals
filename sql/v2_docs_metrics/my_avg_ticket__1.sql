@@ -1,0 +1,1 @@
+SELECT ROUND(AVG(p.service_amount), 2) AS average_ticket FROM payments p WHERE p.business_id = 42 AND COALESCE(p.refunded, 0) = 0 AND p.service_amount > 0 AND p.appointment_id NOT IN (SELECT a.appointment_id FROM appointments a WHERE a.booked_by = 'staff_test')

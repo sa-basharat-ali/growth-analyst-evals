@@ -1,0 +1,1 @@
+SELECT ROUND(SUM(p.service_amount + COALESCE(p.cancellation_fee, 0)) * 1.0 / COUNT(*), 2) AS average_ticket FROM payments p JOIN appointments a ON a.appointment_id = p.appointment_id WHERE p.business_id = 42 AND COALESCE(p.refunded, 0) = 0 AND a.booked_by = 'client'

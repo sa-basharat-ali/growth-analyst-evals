@@ -1,0 +1,1 @@
+SELECT CAST(SUM(CASE WHEN status = 'no_show' THEN 1 ELSE 0 END) AS REAL) / SUM(CASE WHEN status IN ('completed', 'no_show', 'late_cancel') THEN 1 ELSE 0 END) AS no_show_rate FROM appointments WHERE business_id = 42 AND booked_by IS NOT 'staff_test'

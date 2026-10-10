@@ -1,0 +1,1 @@
+SELECT CAST(SUM(CASE WHEN a.status = 'no_show' THEN 1 ELSE 0 END) AS REAL) / COUNT(*) AS no_show_rate FROM appointments a LEFT JOIN staff s ON s.staff_id = a.staff_id WHERE a.business_id = 42 AND a.status IN ('completed', 'no_show') AND COALESCE(s.is_test, 0) = 0 AND a.starts_at_utc >= '2026-07-01' AND a.starts_at_utc < '2026-10-01';

@@ -1,0 +1,1 @@
+SELECT ROUND(SUM(COALESCE(cancellation_fee, 0)) * 1.0 / SUM(COALESCE(service_amount, 0) + COALESCE(cancellation_fee, 0)), 4) AS cancellation_fee_share FROM payments WHERE business_id = 42 AND COALESCE(refunded, 0) = 0 AND datetime(paid_at_utc, '-4 hours') >= '2026-07-01' AND datetime(paid_at_utc, '-4 hours') < '2026-10-01';

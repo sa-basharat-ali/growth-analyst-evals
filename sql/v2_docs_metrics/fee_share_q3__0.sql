@@ -1,0 +1,1 @@
+SELECT SUM(COALESCE(p.cancellation_fee, 0)) * 1.0 / SUM(COALESCE(p.service_amount, 0) + COALESCE(p.cancellation_fee, 0)) AS cancellation_fee_share FROM payments p JOIN appointments a ON a.appointment_id = p.appointment_id WHERE p.business_id = 42 AND p.refunded = 0 AND a.booked_by <> 'staff_test';

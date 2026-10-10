@@ -1,0 +1,1 @@
+SELECT ROUND(SUM(p.service_amount + COALESCE(p.tip_amount, 0)) * 1.0 / COUNT(*), 2) AS average_ticket FROM payments p JOIN appointments a ON a.appointment_id = p.appointment_id JOIN staff s ON s.staff_id = a.staff_id WHERE p.business_id = 42 AND p.refunded = 0 AND p.service_amount > 0 AND s.is_test = 0;
